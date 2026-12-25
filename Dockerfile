@@ -9,6 +9,9 @@ COPY packages/shared/package.json packages/shared/
 COPY packages/server/package.json packages/server/
 COPY packages/client/package.json packages/client/
 
+# Toolchain: npm compiles better-sqlite3 from source during install
+RUN apk add --no-cache python3 make g++
+
 # Install all deps (including devDependencies for build)
 RUN npm ci
 
