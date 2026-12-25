@@ -10,25 +10,25 @@
   },
   "dependencies": {
     "@share-it/shared": "*",
-    "better-sqlite3": "^12.11.1",
+    "better-sqlite3": "^13.2.0",
     "cors": "^2.8.5",
-    "dotenv": "^17.4.2",
-    "express": "^5.2.1",
-    "express-rate-limit": "^8.5.2",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
     "multer": "^2.2.0",
-    "nanoid": "^5.1.16",
-    "node-cron": "^4.5.0",
+    "nanoid": "^6.0.2",
+    "node-cron": "^4.6.0",
     "qrcode": "^1.5.4",
     "ws": "^8.21.0"
   },
   "devDependencies": {
-    "@types/better-sqlite3": "^7.6.12",
+    "@types/better-sqlite3": "^9.6.0",
     "@types/cors": "^2.8.17",
     "@types/express": "^5.0.0",
-    "@types/multer": "^2.1.0",
-    "@types/node": "^24.10.0",
+    "@types/multer": "^2.3.0",
+    "@types/node": "^24.19.4",
     "@types/qrcode": "^1.5.5",
-    "@types/ws": "^8.5.13",
-    "tsx": "^4.22.4"
+    "@types/ws": "^8.18.2",
+    "tsx": "^4.23.15"
   }
 }
